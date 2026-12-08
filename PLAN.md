@@ -1,3 +1,10 @@
+# v1.0.1 — Ko-fi support link (2026-12-08)
+
+- Owner request: add `https://ko-fi.com/teyocesu` to About and ship a release. Branch `dev/v1.0.1` from `origin/main` `b8fad8a` (v1.0.0 plus README Ko-fi line and `.github/FUNDING.yml`).
+- Change: `ProductIdentity.KoFiUrl`, `ko-fi.com` added to the HTTPS link allowlist, fourth Community & contact row (heart glyph, "Support the project"), version 1.0.1, release notes `docs/RELEASE-NOTES-v1.0.1.md`, SPEC v1.0.1 section.
+- Gates: locked restore OK; Release build 0/0; tests 595/595; package policy PASS; Publish + Verify-Package PASS (506 files); installer built and verified.
+- Pending: visual check of the About row in the packaged app, CI on the pushed SHA, merge to `main`, tag `v1.0.1`, publish.
+
 # v1.0.0 execution plan — Instrumento revamp in progress
 
 ## State and baseline

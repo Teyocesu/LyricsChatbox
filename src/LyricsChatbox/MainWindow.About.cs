@@ -31,6 +31,7 @@ public partial class MainWindow
 
     private void OpenAuthorGitHub(object sender, RoutedEventArgs e) => OpenAboutLink(ProductIdentity.AuthorGitHubUrl, CommunityStatus);
     private void OpenVrChatProfile(object sender, RoutedEventArgs e) => OpenAboutLink(ProductIdentity.VrChatProfileUrl, CommunityStatus);
+    private void OpenKoFi(object sender, RoutedEventArgs e) => OpenAboutLink(ProductIdentity.KoFiUrl, CommunityStatus);
     private void ViewRepository(object sender, RoutedEventArgs e) => OpenAboutLink(ProductIdentity.Repository, ProjectStatus);
     private void ViewReleases(object sender, RoutedEventArgs e) => OpenAboutLink(ProductIdentity.ReleasesUrl, ProjectStatus);
     private void ReportIssue(object sender, RoutedEventArgs e)

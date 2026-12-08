@@ -1,14 +1,6 @@
-# Handoff — LyricsChatbox v1.0.0
+# Handoff — LyricsChatbox v1.0.1
 
-- Branch `dev/v1.0.0`, renamed from `codex/v0.8.0` with history intact; the next public release is v1.0.0 and product version remains `0.7.0` until release preparation. Phases 1, 2.3, 2.4, 3, 4, 5A, 5B and 6 are closed and frozen; `main`, tags and releases are untouched. `SPEC.md` is normative and `PLAN.md` holds evidence.
-- Phase 4 closed by owner decision on automated, native isolated and visual-tree evidence. No physical testing was performed for it.
-- Floating stays release-wide unavailable: saved `Compact` is preserved, and effective output is 144 units with no suffix. Do not claim Floating appearance restoration.
-- Home, Display and Settings are one visual tree each, with two columns from 840 DIP of usable width. Every page is full-bleed and Preview has no card anywhere. Do not reintroduce reparenting, card wrappers, page headings or a Split mode.
-- All pages keep scrolling content below the 36-DIP caption band. A physical click on `Rename` stays in the release gate.
-- Native Chatbox Protection is experimental, off by default and unofficial. It reads local log lines only while enabled and VRChat runs. It never promises detection, and a packet can leave before an opening is detected. Desktop passed real client gates; PCVR integration is unverified by owner waiver.
-- Last gates: locked restore, Release build (0/0), full test suite, package policy, diff check.
-- Final release gate, physical: mouse and keyboard on Display, Decorations modal, Tab order, Settings mouse, keyboard, focus and popups, caption-button overlap at 820x650, the 180-DIP Settings index at 820x650, non-100% DPI, screen reader, live playback on Home, candidate search results, Home tab deselection and focus-to-tab retest, VR headset view, automatic lyrics with Lyric Context, real music playback with Native Chatbox Protection, saved-false tray menu. If `Rename` is physically inaccessible, the release is BLOCKED until fixed.
-- Neutral naming is permanent: new branches, commits, PRs, public documentation and release metadata carry no AI model or tool names. History is not rewritten.
-- Manual messaging, Quick Messages and the typing indicator are gone. Manual lyrics matching stays. `quick-messages.json` stays on disk, unread and untouched.
-- Instrumento, the owner-approved visual revamp, replaces the earlier visual system page by page. `SPEC.md` lists what it substitutes. Pages not yet migrated are transitional. One shared Preview stays on Home, Display and Settings.
-- Stages 0, a, b and c are committed locally, and the owner approved Shell and Home. Home, Display, Settings and About are accepted. Logo and Decorations are approved and committed locally, with the centered mark and 256 more Symbols (cap 640). Final features are committed locally in two phases: guided issue report and Recent decorations, then OSC route status, Send test and the accessibility pass. Automated and isolated evidence is in `PLAN.md`; physical QA is complete (agent-performed on Desktop VRChat plus owner-verified for playback, DPI, accessibility and tray; see PLAN). Version is 1.0.0 and the local release candidate is built. Next: push the branch for CI on the exact candidate SHA, then owner approval to merge, tag and publish. PCVR stays waived.
+- v1.0.0 is released (tag `v1.0.0`, commit `1c77d85`). `main` also carries the README Ko-fi line and `.github/FUNDING.yml`.
+- v1.0.1 adds one Ko-fi row to About → Community & contact on branch `dev/v1.0.1`. State, gates and pending steps are in `PLAN.md` § v1.0.1. `SPEC.md` is normative.
+- Neutral naming is permanent: branches, commits, PRs, public docs and release metadata carry no AI model or tool names.
+- Floating stays unavailable; Manual messaging and Quick Messages stay removed; PCVR Native Chatbox Protection stays waived.

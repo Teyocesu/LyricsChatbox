@@ -12,7 +12,8 @@ public static class ExternalLinks
         if (!Uri.TryCreate(url, UriKind.Absolute, out var uri)) return false;
         if (!string.Equals(uri.Scheme, Uri.UriSchemeHttps, StringComparison.OrdinalIgnoreCase)) return false;
         return uri.Host.Equals("github.com", StringComparison.OrdinalIgnoreCase)
-            || uri.Host.Equals("vrchat.com", StringComparison.OrdinalIgnoreCase);
+            || uri.Host.Equals("vrchat.com", StringComparison.OrdinalIgnoreCase)
+            || uri.Host.Equals("ko-fi.com", StringComparison.OrdinalIgnoreCase);
     }
 
     public static string ResolveBundledNoticePath(string baseDirectory) =>

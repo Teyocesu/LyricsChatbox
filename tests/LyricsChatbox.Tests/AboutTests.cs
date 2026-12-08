@@ -15,6 +15,7 @@ public sealed class AboutTests : IDisposable
         Assert.Equal("https://github.com/Teyocesu/LyricsChatbox/blob/main/THIRD_PARTY_NOTICES.md", ProductIdentity.ThirdPartyNoticesUrl);
         Assert.Equal("https://vrchat.com/home/user/usr_5560dde5-e00b-4784-a0ef-c6a6f36130d1", ProductIdentity.VrChatProfileUrl);
         Assert.Equal("teyocesu", ProductIdentity.DiscordUsername);
+        Assert.Equal("https://ko-fi.com/teyocesu", ProductIdentity.KoFiUrl);
     }
 
     [Theory]
@@ -22,6 +23,9 @@ public sealed class AboutTests : IDisposable
     [InlineData("https://github.com/Teyocesu/LyricsChatbox/releases", true)]
     [InlineData("https://github.com/Teyocesu/LyricsChatbox/issues/new", true)]
     [InlineData("https://vrchat.com/home/user/usr_5560dde5-e00b-4784-a0ef-c6a6f36130d1", true)]
+    [InlineData("https://ko-fi.com/teyocesu", true)]
+    [InlineData("http://ko-fi.com/teyocesu", false)]
+    [InlineData("https://ko-fi.com.example.com/teyocesu", false)]
     [InlineData("http://github.com/Teyocesu", false)]
     [InlineData("https://example.com/profile", false)]
     [InlineData("https://discord.gg/invite", false)]
