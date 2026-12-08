@@ -2,6 +2,8 @@
 
 A small Windows app that follows Apple Music or Spotify Desktop playback, finds synchronized lyrics, and sends the current line to the VRChat OSC Chatbox. Built with C# / .NET 10 / WPF. No accounts, telemetry, player credentials or backend.
 
+If you use LyricsChatbox and would like to support its development, you can [leave a tip on Ko-fi](https://ko-fi.com/teyocesu).
+
 ## v1.0.0
 
 Home, Display, Settings and About are redesigned with a new logo and visual system. Decorations add a Recent view and more symbols. Report issue opens a short guide that copies a ready-to-paste report; diagnostics are included only if you choose. Settings → VRChat OSC shows where output goes and how that address was chosen, and **Send test** sends one test message under the normal output rules. Native Chatbox Protection (experimental, off by default) can hold automatic output while you type in VRChat's own Chatbox.
